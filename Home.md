@@ -18,7 +18,7 @@ Simple offline site page based on jquery and bootstrap framework with a customiz
    put this line under body tag <br>
    `<body>`<br>
    `<jdoc:include type="module" name="mod_offline_site_countdown" />`<br>
-   <br> **4**. put offline your site , you should a page like this one 
+   <br> **4**. put offline your site , you should a page like this one <br>
     <br>![admin module config params](https://github.com/nazha1986/joomla3.5/blob/master/mod_offline_site_countdown/mod_offline_site_countdown%231.png)<br>
    
 
