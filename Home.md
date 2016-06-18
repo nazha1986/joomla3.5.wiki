@@ -1,4 +1,4 @@
-``#joomla3.5
+#joomla3.5
 This repository contains modules,components,plugins for joomla 3.5+
 
 ##Modules
