@@ -11,8 +11,10 @@ Simple offline site page based on jquery and bootstrap framework with a customiz
   <br> 1. Download **[mod_offline_site_contdown.zip](#)**
   <br> 2. install it on your joomla site
   <br> 3. edit and manage the installed module input parameters as shown in this picture 
-  <br>![admin module config params](http://img217.imagevenue.com/img.php?image=266689902_mod_offline_site_countdown2_122_1171lo.jpg)
-   
+  <br>
+<br>![admin module config params](https://github.com/nazha1986/joomla3.5/blob/master/mod_offline_site_countdown/mod_offline_site_countdown%232.png)
+  <br> 4. override file **offline.php** on your template it's normaly on siterul.../template/offline.php
+  <br>
 
 
 
